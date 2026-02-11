@@ -51,7 +51,3 @@ Aplikasi ini dibuat sebagai tugas mata kuliah **Pemrograman Lanjut**.
 1. **Angga Alfiansah** (NIM: 240101010032)
 2. **Rissqi Agung Rahmadani** (NIM: 240101010038)
 3. **Ainul Hayati** (NIM: 240101010199)
-
----
-
-Jika ingin menyesuaikan kredit atau informasi akademik, silakan ubah di menu **About & Credits** pada program.
